@@ -19,6 +19,9 @@
     examples: ['200 CFM at 5 psi to aerate a basin', '150 m3/h of biogas at -150 mbar, 1,000 ft altitude', '6 inHg vacuum for a hold-down table, 80 CFM'],
     note: 'Selection based on the 60 Hz curves, ±10 % tolerance. No personal data required.'
   };
+  var DISC = '<div role="note" style="margin:18px 0 0;padding:14px 16px;border:2px solid currentColor;border-radius:8px;font-size:.9rem;line-height:1.5"><strong style="display:block;margin-bottom:4px;text-transform:uppercase;letter-spacing:.03em">' + (FR ? 'Avis important' : 'Important notice') + '</strong>' + (FR
+    ? 'Les recommandations de cet assistant sont fournies à titre informatif et pour une estimation préliminaire seulement. Leur exactitude, leur exhaustivité et leur adéquation à votre application ne sont pas garanties. Vous devez les faire valider par un ingénieur qualifié ou par Stratovac avant de dimensionner, concevoir, acheter ou installer tout équipement. Stratovac Inc. et ses sociétés affiliées déclinent toute responsabilité à l’égard de toute décision, perte ou dommage découlant de l’utilisation de cet assistant ou de ses recommandations.'
+    : 'The recommendations of this assistant are provided for information and preliminary estimation only. They are not guaranteed to be accurate, complete or suitable for your application. You must verify them with a qualified engineer or with Stratovac before sizing, designing, buying or installing any equipment. Stratovac Inc. and its affiliates accept no responsibility or liability for any decision, loss or damage resulting from the use of this assistant or its recommendations.') + '</div>';
   var msgs = [], busy = false, showCta = false;
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function fmt(t) { return esc(t).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\b(ID[A-Z]{1,4}[0-9A-Z.\-]*[0-9A-Z])\b/g, '<strong>$1</strong>').replace(/\n/g, '<br>'); }
@@ -28,7 +31,7 @@
       '<div class="pt-ai-log" id="pa-log" aria-live="polite">' + msgs.map(function (m) { return '<div class="pt-ai-m pt-ai-' + (m.role === 'user' ? 'u' : 'a') + '"><small>' + (m.role === 'user' ? T.you : T.bot) + '</small><p>' + fmt(m.content) + '</p></div>'; }).join('') + (busy ? '<p class="pt-note">' + T.think + '</p>' : '') + '</div>' +
       '<form class="pt-ai-f" id="pa-f"><textarea id="pa-in" rows="2" placeholder="' + T.ph + '" aria-label="' + T.ph + '"' + (busy ? ' disabled' : '') + '></textarea><button class="btn btn--solid" type="submit"' + (busy ? ' disabled' : '') + '>' + T.send + '</button></form>' +
       (showCta ? '<div class="pt-ok pt-cta"><p><strong>' + T.ctaT + '</strong><br>' + T.ctaS + '</p><p class="pt-acts"><a class="btn btn--solid" href="' + T.portal + '#signup">' + T.ctaB + '</a><a class="pt-link" href="' + T.portal + '">' + T.login + '</a></p></div>' : '') +
-      '<p class="pt-note">' + T.note + '</p></section>';
+      '<p class="pt-note">' + T.note + '</p>' + DISC + '</section>';
     var log = document.getElementById('pa-log'); log.scrollTop = log.scrollHeight;
     var inp = document.getElementById('pa-in');
     inp.onkeydown = function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); document.getElementById('pa-f').requestSubmit(); } };
