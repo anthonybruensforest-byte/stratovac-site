@@ -27,6 +27,8 @@ Quotes are made on request: send the operating point (gas, flow, inlet and outle
 - [Soufflante régénérative haute vitesse (français)](https://stratovac.ca/fr/soufflante-haute-vitesse/)
 
 ## Custom engineered
+- [Custom high-pressure gas boosters](https://stratovac.ca/custom-high-pressure-booster/): Side-channel boosters engineered for the customer’s gas, with casings rated up to 80 bar (1,160 psi). FAQ on gases, materials, sealing, leak rate and flow.
+- [Surpresseurs de gaz haute pression sur mesure (français)](https://stratovac.ca/fr/surpresseur-haute-pression-sur-mesure/)
 - [High-pressure natural gas booster](https://stratovac.ca/natural-gas-booster/): A magnetically coupled side-channel booster with a stainless steel casing. Identical units stack in series to reach the discharge pressure the job needs.
 - [Surpresseur haute pression pour gaz naturel (français)](https://stratovac.ca/fr/surpresseur-gaz-naturel/)
 - [Biogas regenerative blower](https://stratovac.ca/biogas-blower/): A gearless, oil-free blower built to move wet, corrosive biogas around the clock. No gearbox, no belts and no shaft seals.
