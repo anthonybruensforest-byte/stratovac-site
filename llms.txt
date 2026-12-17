@@ -20,7 +20,7 @@ Quotes are made on request: send the operating point (gas, flow, inlet and outle
 - [Oil-free claw vacuum pumps](https://stratovac.ca/claw-vacuum-pumps/): Dry-running claw vacuum pumps, 30 to 1,140 m³/h, air- or water-cooled, 50 and 60 Hz.
 - [Pompes à vide à griffes sans huile (français)](https://stratovac.ca/fr/pompes-a-vide-a-griffes/)
 - [High-speed turbo blower](https://stratovac.ca/turbo-blower/): A compact, oil-free turbo blower with a patented high-speed motor and a built-in variable frequency drive. Speed is set from the screen or over MODBUS, and the unit needs no routine maintenance.
-- [Turbosouffleuse haute vitesse (français)](https://stratovac.ca/fr/soufflante-turbo/)
+- [Soufflante turbo haute vitesse (français)](https://stratovac.ca/fr/soufflante-turbo/)
 - [Standard regenerative blowers](https://stratovac.ca/standard-blowers/): Side-channel blowers for vacuum and pressure, from small single-stage units to three-stage models. Motors come in 50 and 60 Hz, with explosion-proof, CSA and ULc certified options.
 - [Soufflantes régénératives standard (français)](https://stratovac.ca/fr/soufflantes-standard/)
 - [High-speed regenerative blower](https://stratovac.ca/high-speed-blower/): A compact, lightweight blower for equipment where space and weight count. The same unit works as a vacuum pump or a compressor over its whole performance curve.
@@ -29,6 +29,8 @@ Quotes are made on request: send the operating point (gas, flow, inlet and outle
 ## Custom engineered
 - [Custom high-pressure gas boosters](https://stratovac.ca/custom-high-pressure-booster/): Side-channel boosters engineered for the customer’s gas, with casings rated up to 80 bar (1,160 psi). FAQ on gases, materials, sealing, leak rate and flow.
 - [Surpresseurs de gaz haute pression sur mesure (français)](https://stratovac.ca/fr/surpresseur-haute-pression-sur-mesure/)
+- [High-pressure boosters for gas dryer manufacturers](https://stratovac.ca/high-pressure-gas-dryer-booster/): Oil-free, hermetic side-channel boosters working at the process pressure of high-pressure gas dryers (nitrogen, oxygen, natural gas, biogas), casings rated up to 80 bar.
+- [Surpresseurs haute pression pour fabricants de sécheurs de gaz (français)](https://stratovac.ca/fr/surpresseur-secheur-gaz-haute-pression/)
 - [High-pressure natural gas booster](https://stratovac.ca/natural-gas-booster/): A magnetically coupled side-channel booster with a stainless steel casing. Identical units stack in series to reach the discharge pressure the job needs.
 - [Surpresseur haute pression pour gaz naturel (français)](https://stratovac.ca/fr/surpresseur-gaz-naturel/)
 - [Biogas regenerative blower](https://stratovac.ca/biogas-blower/): A gearless, oil-free blower built to move wet, corrosive biogas around the clock. No gearbox, no belts and no shaft seals.
